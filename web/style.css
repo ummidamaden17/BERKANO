@@ -1,0 +1,553 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #173e2c;
+  background: #e7eee5;
+  font-synthesis: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  background: #f7f9f5;
+  border-radius: 28px;
+  overflow: clip;
+  box-shadow: 0 15px 50px #234d2810;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 22px 12px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 650;
+  color: #205c3b;
+  letter-spacing: -1px;
+}
+
+.tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #205c3b;
+  background: #e4eee0;
+  border-radius: 20px;
+  padding: 8px 12px;
+}
+
+main {
+  padding: 0 22px 20px;
+}
+
+.hero {
+  padding: 10px 0 18px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 500;
+  color: #68766b;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 31px;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin: 18px 0;
+}
+
+h2 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 15px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #657d6d;
+  margin: 10px 0;
+}
+
+.card {
+  background: transparent;
+  padding: 0;
+  border: none;
+}
+
+.preview {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 22px;
+  margin-bottom: 16px;
+}
+
+.upload {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 140px;
+  padding: 20px;
+  border: 1px dashed #b1c8b6;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.upload:hover {
+  background: #e7f0e3;
+}
+
+.upload-icon {
+  font-size: 27px;
+}
+
+.upload strong {
+  font-size: 18px;
+  font-weight: 600;
+  color: #17251c;
+}
+
+.upload input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.upload:focus-within {
+  outline: 2px solid #205c3b;
+}
+
+small {
+  color: #68776b;
+  font-size: 13px;
+}
+
+.analyze {
+  width: 100%;
+  min-height: 58px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 20px;
+  background: #205c3b;
+  color: white;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.analyze:hover {
+  background: #17492e;
+}
+
+.analyze:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.insights {
+  background: #e5efe1;
+  border-radius: 22px;
+  padding: 20px;
+  margin-top: 16px;
+}
+
+.insights h2 {
+  color: #17291e;
+}
+
+.insights p {
+  color: #657368;
+}
+
+.result {
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-bottom: 14px;
+}
+
+.error {
+  background: #fce8e6;
+  color: #a32b2b;
+  border-radius: 14px;
+  padding: 14px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.about {
+  padding: 24px 0 10px;
+}
+
+.about p {
+  font-size: 14px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #dce5d9;
+  background: #f7f9f5;
+  padding: 20px 12px;
+}
+
+nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #205c3b;
+  font-size: 25px;
+}
+
+nav span {
+  font-size: 14px;
+  color: #68766b;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 0;
+  }
+
+  .app {
+    min-height: 100vh;
+    border-radius: 0;
+  }
+}
+
+
+
+.auth {
+  min-height: 90vh;
+  padding: 40px 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-logo {
+  width: 72px;
+  height: 72px;
+  background: #205c3b;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  font-size: 35px;
+  margin: 0 auto 12px;
+}
+
+.brand {
+  text-align: center;
+  font-size: 30px;
+  color: #205c3b;
+}
+
+.auth h1 {
+  margin-top: 30px;
+}
+
+.auth form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.auth label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.auth input {
+  width: 100%;
+  padding: 16px;
+  background: white;
+  border: 1px solid #d4dfd2;
+  border-radius: 14px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+}
+
+.auth input:focus {
+  border-color: #205c3b;
+  box-shadow: 0 0 0 3px #205c3b15;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.auth-switch button,
+.guest {
+  border: none;
+  background: transparent;
+  color: #205c3b;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.guest {
+  padding: 20px;
+  margin-top: 15px;
+  border-top: 1px solid #d4dfd2;
+}
+
+.auth > small {
+  text-align: center;
+}
+
+
+
+.settings-page {
+  padding: 20px;
+}
+
+.settings-page h1 {
+  color: #245439;
+  margin-bottom: 24px;
+}
+
+.settings-card {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.language-option {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin-top: 10px;
+  border: 1px solid #dce8dc;
+  border-radius: 12px;
+  background: #f4f8f2;
+  color: #245439;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.language-option.selected {
+  background: #245439;
+  color: white;
+  border-color: #245439;
+}
+
+
+.page {
+  padding: 20px;
+  padding-bottom: 100px;
+  color: #245439;
+}
+
+.welcome-card {
+  background: linear-gradient(135deg, #245439, #46845a);
+  color: white;
+  border-radius: 26px;
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.plant-emoji {
+  font-size: 55px;
+}
+
+.page-button {
+  width: 100%;
+  padding: 15px;
+  background: white;
+  color: #245439;
+  border: none;
+  border-radius: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.feature-card {
+  background: white;
+  border: 1px solid #e2ebdf;
+  border-radius: 20px;
+  padding: 22px 10px;
+  color: #245439;
+  cursor: pointer;
+}
+
+.feature-card span {
+  font-size: 35px;
+}
+
+.guide-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.guide-icon {
+  font-size: 45px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 24px;
+  text-align: center;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  background: #e4efe1;
+  border-radius: 50%;
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+  margin: auto;
+}
+
+.profile-option,
+.signout-button {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  background: white;
+  color: #245439;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signout-button {
+  background: #fce8e8;
+  color: #b53c3c;
+  text-align: center;
+}
+
+
+
+.bottom-nav {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 4px;
+  background: white;
+  border-top: 1px solid #e1ebdf;
+  z-index: 100;
+}
+
+.bottom-nav .nav-item {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  color: #829184;
+  padding: 8px 2px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.bottom-nav .nav-item.active {
+  background: #e4efe1;
+  color: #245439;
+}
+
+.nav-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.nav-label {
+  font-size: 10px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.settings-page {
+  padding-bottom: 100px;
+}
+
+.result {
+  white-space: pre-wrap;
+}
+
+.result {
+  white-space: pre-wrap;
+  line-height: 1.8;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.insights {
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.insights h2 {
+  margin-bottom: 20px;
+}
+
+.insights small {
+  display: block;
+  margin-top: 20px;
+  opacity: 0.7;
+}
